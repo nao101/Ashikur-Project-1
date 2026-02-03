@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --primary-color: #fc0;
+  --secondary-color: #353535;
+}
+
+/* Common CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    overflow-x: hidden;
+}
+
+a { text-decoration: none; }
+ul, li { list-style: none; }
+
+
+.nav-logo {
+    max-width: 140px; 
+    height: auto;
+}
+
+/* Navbar */
+nav {
+     box-shadow: none;
+     padding: 20px 0;
+}
+
+nav ul li {
+    padding: 0 22px;
+}
+
+nav ul li a {
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color: var(--secondary-color) !important;
+}
+
+nav ul li a.active,
+nav ul li a:hover {
+    border-bottom: 1px solid var(--secondary-color);
+}
+
+nav .navbar-toggler {
+    border: 1px solid var(--secondary-color);
+    background: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+
+.hero-section {
+    padding: 60px 0;
+}
+
+.sub-title {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+.main-title {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #666;
+    max-width: 450px;
+    line-height: 1.6;
+}
+
+
+.btn-primary-custom {
+    background: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.btn-outline-custom {
+    border: 1.5px solid var(--secondary-color);
+    color: var(--secondary-color);
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+
+.social-box span {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.social-icons a {
+    color: var(--secondary-color);
+    font-size: 18px;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--primary-color);
+}
+
+
+.hero-img-container {
+    display: inline-block;
+    position: relative;
+    max-width: 480px; 
+    width: 100%;
+}
+
+.hero-img {
+    width: 100%;
+    height: auto;
+}
+
+.floating-badge {
+    position: absolute;
+    top: 25%;
+    left: -10px;
+    background: #fff;
+    padding: 10px 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 2;
+}
+
+.badge-icon {
+    background: var(--primary-color);
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+/* Mobile Responsive */
+@media (min-width: 700px) and (max-width: 991px) {
+    .main-title { font-size: 42px; }
+    nav {
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    }
+}
